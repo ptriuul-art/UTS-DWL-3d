@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royal Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+        <aside class="sidebar">
+            <div class="logo">Royal Dashboard</div>
+            <nav class="menu">
+                <ul>
+                    <li class="active"><i class="fas fa-home"></i> Home</li>
+                    <li><i class="fas fa-user-graduate"></i> Mahasiswa</li>
+                    <li><i class="fas fa-school"></i> Kelas</li>
+                    <li><i class="fas fa-list-alt"></i> Aktifitas</li>
+                    <li><i class="fas fa-chart-bar"></i> Statistik</li>
+                    <li><i class="fas fa-cog"></i> Settings</li>
+                    <li><i class="fas fa-file-alt"></i> Dokumen</li>
+                    <li><i class="fas fa-sign-out-alt"></i> Sign Out</li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="main-header">
+                <input type="text" placeholder="Cari Kelas, Dokumen, Aktifitas dll..." class="search-box">
+            </header>
+
+            <section class="welcome-banner">
+                <div class="welcome-text">
+                    <h2>SELAMAT DATANG, Nabila Zuliana Putri</h2>
+                    <h2>Kelas SI-3D</h2>
+                    <p>Kamu memiliki Statistik, 3 Progres Kelas, 4 Aktifitas Selanjutnya dan 3 Lampiran Dokumen yang ada pada aplikasi ini.</p>
+                </div>
+                <div class="user-profile">
+                    <div class="avatar">
+                      <img src="profil.jpg" alt="foto profil mahasiswa" class="profile-img">
+                </div>
+            </section>
+
+            <section class="content-widgets">
+                
+                <div class="widget statistic-widget">
+                    <h3>Statistik Mahasiswa</h3>
+                    <div class="chart-container">
+                        <div class="bar-chart">
+                            <img src="foto.svg" alt="foto diagram" class="statistik-img">
+                        </div>
+                        <div class="chart-labels">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="widget progress-widget">
+                    <h3>Progres Kelas</h3>
+                    <div class="progress-list">
+                        <p><strong>Matakuliah A</strong> <span> 78 Pendaftar</span></p>
+                        <div class="progress-bar-line"><div style="width: 78%;"></div></div>
+                        <p><strong>Matakuliah B</strong> <span> 30 Pendaftar</span></p>
+                        <div class="progress-bar-line"><div style="width: 30%;"></div></div>
+                        <p><strong>Matakuliah C</strong> <span> 40 Pendaftar</span></p>
+                        <div class="progress-bar-line"><div style="width: 40%;"></div></div>
+                        <p><strong>Matakuliah D</strong> <span> 10 Pendaftar</span></p>
+                        <div class="progress-bar-line"><div style="width: 10%;"></div></div>
+                    </div>
+                </div>
+
+                <div class="widget activity-widget">
+                    <h3>Aktifitas Selanjutnya</h3>
+                    <div class="activity-list">
+                        <div class="activity-item">
+                            <p><strong>Perkuliahan Daring 1</strong></p>
+                            <span>Senin, 15 Januari 2025</span>
+                        </div>
+                        <div class="activity-item">
+                            <p><strong>Perkuliahan Daring 1</strong></p>
+                            <span>Selasa, 18 Februari 2025</span>
+                        </div>
+                        <div class="activity-item">
+                            <p><strong>Perkuliahan Daring 1</strong></p>
+                            <span>Rabu, 18 Maret 2025</span>
+                        </div>
+                        <div class="activity-item">
+                            <p><strong>Perkuliahan Daring 1</strong></p>
+                            <span>Kamis, 16 April 2025</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <section class="Lampiran">
+                <h3>Lampiran</h3>
+                <div class="attachment-list">
+                    <div class="attachment-item">
+                        <p><strong>Lampiran Dokumen 1</strong> - Matakuliah A | Tugas Bersama Perkuliahan Daring</p>
+                        <a href="#">Lihat Dokumen</a>
+                    </div>
+                    <div class="attachment-item">
+                        <p><strong>Lampiran Dokumen 2</strong> - Matakuliah B | Tugas Bersama Perkuliahan Daring</p>
+                        <a href="">Lihat Dokumen</a>
+                    </div>
+                    <div class="attachment-item">
+                        <p><strong>Lampiran Dokumen 3</strong> - Matakuliah C | Tugas Bersama Perkuliahan Daring</p>
+                        <a href="">Lihat Dokumen</a>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+</body>
+</html>
